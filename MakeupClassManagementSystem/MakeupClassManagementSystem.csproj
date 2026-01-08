@@ -1,0 +1,208 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{F533334E-3CA1-4727-AFCF-DE71C3E1CB57}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>MakeupClassManagementSystem</RootNamespace>
+    <AssemblyName>MakeupClassManagementSystem</AssemblyName>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Configuration" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Data.SqlClient, Version=4.6.2.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Data.SqlClient.4.9.0\lib\net462\System.Data.SqlClient.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+    <Reference Include="System.Xml.Linq" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Admin Panel\Admin_Dashboard_Form.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Admin Panel\Admin_Dashboard_Form.Designer.cs">
+      <DependentUpon>Admin_Dashboard_Form.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Admin Panel\New_Registered_Form.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Admin Panel\New_Registered_Form.Designer.cs">
+      <DependentUpon>New_Registered_Form.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Admin Panel\ScheduleEditForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Admin Panel\ScheduleEditForm.Designer.cs" />
+    <Compile Include="Admin Panel\User_List_Form.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Admin Panel\User_List_Form.Designer.cs">
+      <DependentUpon>User_List_Form.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Database\DatabaseConnection.cs" />
+    <Compile Include="Login_Form.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Login_Form.Designer.cs">
+      <DependentUpon>Login_Form.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Models\Course.cs" />
+    <Compile Include="Models\Notice.cs" />
+    <Compile Include="Models\Schedule.cs" />
+    <Compile Include="Models\User.cs" />
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+    <Compile Include="SignIn_Form.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SignIn_Form.Designer.cs">
+      <DependentUpon>SignIn_Form.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Student Panel\St_MyCourses_Form.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Student Panel\St_MyCourses_Form.Designer.cs">
+      <DependentUpon>St_MyCourses_Form.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Student Panel\Student_Dashboard_Form.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Student Panel\Student_Dashboard_Form.Designer.cs">
+      <DependentUpon>Student_Dashboard_Form.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Student Panel\View_Notice_Form.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Student Panel\View_Notice_Form.Designer.cs">
+      <DependentUpon>View_Notice_Form.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Teacher Panel\Book_Schedule_Form.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Teacher Panel\Book_Schedule_Form.Designer.cs">
+      <DependentUpon>Book_Schedule_Form.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Teacher Panel\My_Course_Form.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Teacher Panel\My_Course_Form.Designer.cs">
+      <DependentUpon>My_Course_Form.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Teacher Panel\Notice_Form.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Teacher Panel\Notice_Form.Designer.cs">
+      <DependentUpon>Notice_Form.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Teacher Panel\Teacher_Dashboard.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Teacher Panel\Teacher_Dashboard.Designer.cs">
+      <DependentUpon>Teacher_Dashboard.cs</DependentUpon>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+    <None Include="Database\CreateDatabase.sql" />
+    <None Include="packages.config" />
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\295128.png" />
+    <None Include="Resources\American_International_University-Bangladesh_Monogram.svg.png" />
+    <None Include="Resources\Login-PNG-Photo.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <Folder Include="obj\" />
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="Admin Panel\Admin_Dashboard_Form.resx">
+      <DependentUpon>Admin_Dashboard_Form.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Admin Panel\New_Registered_Form.resx">
+      <DependentUpon>New_Registered_Form.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Admin Panel\User_List_Form.resx">
+      <DependentUpon>User_List_Form.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Login_Form.resx">
+      <DependentUpon>Login_Form.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SignIn_Form.resx">
+      <DependentUpon>SignIn_Form.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Student Panel\St_MyCourses_Form.resx">
+      <DependentUpon>St_MyCourses_Form.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Student Panel\Student_Dashboard_Form.resx">
+      <DependentUpon>Student_Dashboard_Form.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Student Panel\View_Notice_Form.resx">
+      <DependentUpon>View_Notice_Form.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Teacher Panel\Book_Schedule_Form.resx">
+      <DependentUpon>Book_Schedule_Form.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Teacher Panel\My_Course_Form.resx">
+      <DependentUpon>My_Course_Form.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Teacher Panel\Notice_Form.resx">
+      <DependentUpon>Notice_Form.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Teacher Panel\Teacher_Dashboard.resx">
+      <DependentUpon>Teacher_Dashboard.cs</DependentUpon>
+    </EmbeddedResource>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

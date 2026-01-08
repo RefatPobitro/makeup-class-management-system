@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.11.35312.102
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MakeupClassManagementSystem", "MakeupClassManagementSystem\MakeupClassManagementSystem.csproj", "{F533334E-3CA1-4727-AFCF-DE71C3E1CB57}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{F533334E-3CA1-4727-AFCF-DE71C3E1CB57}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F533334E-3CA1-4727-AFCF-DE71C3E1CB57}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F533334E-3CA1-4727-AFCF-DE71C3E1CB57}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F533334E-3CA1-4727-AFCF-DE71C3E1CB57}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {BAE3E8BC-02C1-40D5-9DF3-873DF07538C5}
+	EndGlobalSection
+EndGlobal
